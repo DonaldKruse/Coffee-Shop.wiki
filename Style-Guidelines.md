@@ -32,6 +32,10 @@ cool_class(int _arg1,
            _name(name)
            {}
 ```
+
+## Comments
+Comments are crucial to the code, so use them. There will be more guidelines for comments in the future.
+
 ## Other
 Try to remain consistent throughout a file (or the code base in general) when it comes to using parentheses, brackets, braces and indentation.  This guideline is a work in progress and will probably get bigger and change (within reason). **If in doubt**, refer to the Google style sheet and use your best judgement.
 
